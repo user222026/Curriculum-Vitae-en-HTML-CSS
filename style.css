@@ -1,0 +1,60 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f0e6;
+    color: #333333;
+    margin: 40px auto;
+    max-width: 900px;
+}
+
+.encabezado {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.encabezado h1 {
+    color: #2c3e50;
+    text-align: left;
+}
+
+.encabezado img {
+    width: 150px;
+    height: 150px;
+    margin: 0;
+    border-radius: 50%;
+}
+
+.datos-personales,
+.perfil,
+.estudios,
+.experiencia,
+.otros-conocimientos {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.tabla-estudios {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.tabla-estudios th,
+.tabla-estudios td {
+    padding: 12px 20px;
+    text-align: left;
+}
+
+.tabla-estudios th {
+    font-weight: bold;
+}
+
+p {
+    line-height: 1.5;
+}
+
+li {
+    margin-bottom: 5px;
+}
